@@ -1,0 +1,220 @@
+{
+  "main": {
+    "id": "77be8ca9f09ebabd",
+    "type": "split",
+    "children": [
+      {
+        "id": "791ccd4c2fe64189",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9523423e751a5d9a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "06 - Applicazioni allo studio delle funzioni/6.9 - Composizioni con logaritmi, esponenziali e radicali.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "6.9 - Composizioni con logaritmi, esponenziali e radicali"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "85fb22f6cd87c3e9",
+    "type": "split",
+    "children": [
+      {
+        "id": "fc3c1f4446cc4521",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "86386146bef1acdc",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Esplora file"
+            }
+          },
+          {
+            "id": "19073642e60a1541",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Ricerca"
+            }
+          },
+          {
+            "id": "9a632d5adf038f4f",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Segnalibri"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "6ea7add9be095052",
+    "type": "split",
+    "children": [
+      {
+        "id": "e6dcaf77cb1614ed",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3a71a2657314b9ed",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "06 - Applicazioni allo studio delle funzioni/6.9 - Composizioni con logaritmi, esponenziali e radicali.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Riferimenti"
+            }
+          },
+          {
+            "id": "c6b9efe247611a2b",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "06 - Applicazioni allo studio delle funzioni/6.9 - Composizioni con logaritmi, esponenziali e radicali.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Collegamenti in uscita"
+            }
+          },
+          {
+            "id": "d571958b31a95cae",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etichette"
+            }
+          },
+          {
+            "id": "df1730eaf0799b10",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Tutte le proprietà"
+            }
+          },
+          {
+            "id": "36e0b62715a048d4",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "06 - Applicazioni allo studio delle funzioni/6.9 - Composizioni con logaritmi, esponenziali e radicali.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Struttura"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Apri selettore rapido": false,
+      "graph:Apri vista grafo": false,
+      "canvas:Crea nuova lavagna": false,
+      "daily-notes:Apri nota giornaliera": false,
+      "templates:Inserisci modello": false,
+      "command-palette:Apri riquadro comandi": false,
+      "bases:Crea nuova Base": false
+    }
+  },
+  "active": "9523423e751a5d9a",
+  "lastOpenFiles": [
+    "06 - Applicazioni allo studio delle funzioni/6.8 - Restrizioni del dominio.md",
+    "06 - Applicazioni allo studio delle funzioni/6.7 - Determinazione della funzione inversa.md",
+    "06 - Applicazioni allo studio delle funzioni/6.6 - Iniettività, suriettività e invertibilità.md",
+    "06 - Applicazioni allo studio delle funzioni/6.5 - Massimo, minimo, infimo e supremo.md",
+    "06 - Applicazioni allo studio delle funzioni/6.4 - Monotonia senza utilizzare le derivate.md",
+    "06 - Applicazioni allo studio delle funzioni/6.3 - Zeri e segno delle funzioni.md",
+    "06 - Applicazioni allo studio delle funzioni/6.2 - Immagine di funzioni trigonometriche composte.md",
+    "06 - Applicazioni allo studio delle funzioni/6.1 - Dominio di funzioni trigonometriche composte.md",
+    "05 - Equazioni e disequazioni goniometriche/5.10 - Sistemi e studio del segno.md",
+    "05 - Equazioni e disequazioni goniometriche/5.9 - Equazioni e disequazioni con funzioni inverse.md",
+    "05 - Equazioni e disequazioni goniometriche/5.8 - Disequazioni elementari con la tangente.md",
+    "05 - Equazioni e disequazioni goniometriche/5.7 - Disequazioni elementari con il coseno.md",
+    "05 - Equazioni e disequazioni goniometriche/5.6 - Disequazioni elementari con il seno.md",
+    "05 - Equazioni e disequazioni goniometriche/5.5 - Equazioni riconducibili a equazioni algebriche.md",
+    "05 - Equazioni e disequazioni goniometriche/5.4 - Equazioni con argomento composto.md",
+    "05 - Equazioni e disequazioni goniometriche/5.3 - Equazioni elementari con la tangente.md",
+    "05 - Equazioni e disequazioni goniometriche/5.2 - Equazioni elementari con il coseno.md",
+    "05 - Equazioni e disequazioni goniometriche/5.1 - Equazioni elementari con il seno.md",
+    "04 - Identità e algebra trigonometrica/4.6 - Semplificazione delle espressioni trigonometriche.md",
+    "04 - Identità e algebra trigonometrica/4.5 - Formule di bisezione e riduzione delle potenze.md",
+    "04 - Identità e algebra trigonometrica/4.4 - Formule di duplicazione.md",
+    "04 - Identità e algebra trigonometrica/4.2 - Relazioni tra seno, coseno e tangente.md",
+    "04 - Identità e algebra trigonometrica/4.1 - Identità goniometrica fondamentale.md",
+    "04 - Identità e algebra trigonometrica/4.3 - Formule di addizione e sottrazione.md",
+    "03 - Funzioni trigonometriche inverse/3.7 - Confronto tra le funzioni inverse.md",
+    "03 - Funzioni trigonometriche inverse/3.6 - Composizione tra funzioni dirette e inverse.md"
+  ]
+}
